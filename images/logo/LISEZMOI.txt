@@ -1,0 +1,15 @@
+========================================
+  DOSSIER LOGO — PCSM-CI
+========================================
+
+Placez votre logo dans ce dossier avec l'un de ces noms :
+
+  • logo.png   (recommandé, fond transparent)
+  • logo.jpg
+  • logo.svg
+  • logo.webp
+
+Le site affichera automatiquement votre fichier.
+Format conseillé : 200 à 400 px de large, fond transparent si possible.
+
+Si aucun fichier n'est présent, une icône par défaut s'affichera.

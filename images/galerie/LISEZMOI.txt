@@ -1,0 +1,17 @@
+========================================
+  GALERIE — PCSM-CI
+========================================
+
+Fichiers utilisés par le site :
+
+  atelier-syndical.jpg  → Ateliers
+  formation.jpg         → Formations
+  rencontre.jpg         → Rencontres
+  plaidoyer.jpg         → Plaidoyer
+  assistance.jpg        → Assistance juridique
+  migration.jpg         → Migration du travail
+
+Pour vos photos officielles : remplacez ces fichiers
+(en gardant les mêmes noms) ou modifiez index.html.
+
+Format conseillé : JPG, 1200 px de large minimum.

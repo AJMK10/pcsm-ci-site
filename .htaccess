@@ -1,0 +1,14 @@
+# Encodage UTF-8 obligatoire (evite les caracteres casses dans le navigateur)
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .htm .css .js .json .xml .txt .php
+
+# PHP : en-tete JSON/HTML en UTF-8 si les modules Apache le permettent
+<IfModule mod_php.c>
+  php_value default_charset "UTF-8"
+</IfModule>
+<IfModule mod_php7.c>
+  php_value default_charset "UTF-8"
+</IfModule>
+<IfModule mod_php8.c>
+  php_value default_charset "UTF-8"
+</IfModule>

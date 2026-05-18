@@ -1,0 +1,193 @@
+/* ===== Sélecteur de langue — intégration topbar ===== */
+
+.lang-picker {
+  position: relative;
+  z-index: 2;
+}
+
+.lang-picker__trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  height: 2.35rem;
+  padding: 0 0.7rem 0 0.5rem;
+  box-sizing: border-box;
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition:
+    border-color var(--transition),
+    box-shadow var(--transition),
+    background var(--transition);
+}
+
+.lang-picker__globe {
+  display: grid;
+  place-items: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  border-radius: 50%;
+  font-size: 0.78rem;
+  flex-shrink: 0;
+}
+
+.lang-picker__value {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+.lang-picker__name {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  max-width: 5rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lang-picker__iso {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.lang-picker__chevron {
+  font-size: 0.55rem;
+  opacity: 0.55;
+  transition: transform var(--transition);
+}
+
+.lang-picker.is-open .lang-picker__chevron {
+  transform: rotate(180deg);
+}
+
+.lang-picker__panel {
+  position: absolute;
+  top: calc(100% + 0.45rem);
+  right: 0;
+  min-width: 15rem;
+  padding: 0.5rem 0;
+  background: var(--white);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  animation: langPanelIn 0.2s ease-out;
+}
+
+@keyframes langPanelIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.lang-picker__heading {
+  margin: 0 0 0.25rem;
+  padding: 0 1rem 0.5rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gray-300);
+  border-bottom: 1px solid var(--gray-50);
+}
+
+.lang-picker__list {
+  list-style: none;
+  margin: 0;
+  padding: 0.2rem 0;
+  max-height: 14rem;
+  overflow-y: auto;
+}
+
+.lang-picker__option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-body);
+  color: var(--gray-900);
+  transition: background var(--transition);
+}
+
+.lang-picker__option-name {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+.lang-picker__option-iso {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--gray-300);
+}
+
+.lang-picker__option-note {
+  font-size: 0.62rem;
+  font-weight: 600;
+  color: var(--green);
+  white-space: nowrap;
+}
+
+.lang-picker__option-check {
+  font-size: 0.65rem;
+  color: var(--green);
+  opacity: 0;
+  transition: opacity var(--transition);
+}
+
+.lang-picker__option:hover {
+  background: var(--gray-50);
+}
+
+.lang-picker__option.is-active {
+  background: rgba(var(--green-rgb), 0.08);
+}
+
+.lang-picker__option.is-active .lang-picker__option-name {
+  color: var(--green-dark);
+  font-weight: 600;
+}
+
+.lang-picker__option.is-active .lang-picker__option-check {
+  opacity: 1;
+}
+
+.gtranslate-engine {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+@media (max-width: 992px) {
+  .lang-picker__iso {
+    display: none;
+  }
+
+  .lang-picker__trigger {
+    height: 2.35rem;
+    padding: 0 0.55rem;
+  }
+
+  .lang-picker__name {
+    max-width: 3.5rem;
+    font-size: 0.72rem;
+  }
+}

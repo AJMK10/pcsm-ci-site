@@ -1,0 +1,19 @@
+# Dépendances PHP (réinstaller : composer install)
+/vendor/
+
+# Secrets & données locales
+/config/mail.config.php
+/data/
+.env
+.env.*
+
+# IDE & OS
+.vscode/
+.cursor/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporaires
+*.log
+tools/remaining.txt

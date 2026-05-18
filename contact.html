@@ -1,0 +1,256 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Contactez la PCSM-CI — formulaire, e-mail et localisation à Abidjan, Côte d'Ivoire.">
+  <meta http-equiv="content-language" content="fr">
+  <title>Contact | PCSM-CI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/topbar.css">
+  <link rel="stylesheet" href="css/gtranslate.css">
+  <link rel="stylesheet" href="css/mobile.css">
+  <link rel="icon" href="images/logo/log.png" type="image/png">
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__wrap">
+      <img src="images/logo/log.png" alt="" class="loader__logo" width="80" height="80">
+      <div class="loader__ring" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <header class="site-header" id="header">
+    <div class="utility-bar">
+      <div class="container utility-bar__inner">
+        <a href="mailto:Plateformemigrations.ci@gmail.com" class="utility-bar__item">
+          <i class="fas fa-envelope"></i> Plateformemigrations.ci@gmail.com
+        </a>
+        <span class="utility-bar__item">
+          <i class="fas fa-location-dot"></i> Abidjan, Côte d'Ivoire
+        </span>
+      </div>
+    </div>
+    <div class="topbar">
+      <div class="container topbar__shell">
+        <button type="button" class="topbar__toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <a href="index.html" class="topbar__brand">
+          <img src="images/logo/log.png" alt="Logo PCSM-CI" class="site-logo is-loaded" id="nav-logo" width="44" height="44">
+          <span class="topbar__brand-fallback nav__logo-fallback" aria-hidden="true"><i class="fas fa-hands-holding-circle"></i></span>
+          <span class="topbar__brand-text">PCSM<span>-CI</span></span>
+        </a>
+        <nav class="topbar__nav" id="nav-menu" aria-label="Navigation principale">
+          <ul class="topbar__list">
+            <li><a href="index.html#accueil" class="topbar__link" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="index.html#apropos" class="topbar__link" data-i18n="nav.about">À propos</a></li>
+            <li><a href="index.html#services" class="topbar__link" data-i18n="nav.services">Services</a></li>
+            <li><a href="index.html#mission" class="topbar__link" data-i18n="nav.mission">Mission</a></li>
+            <li><a href="index.html#galerie" class="topbar__link" data-i18n="nav.gallery">Galerie</a></li>
+            <li><a href="index.html#temoignages" class="topbar__link" data-i18n="nav.testimonials">Témoignages</a></li>
+            <li><a href="faq.html" class="topbar__link" data-i18n="nav.faq">FAQ</a></li>
+            <li><a href="contact.html" class="topbar__link active" data-i18n="nav.contact">Contact</a></li>
+            <li class="topbar__item--mobile-only">
+              <a href="http://62.210.131.72:9091/login.xhtml" class="topbar__link topbar__link--login" target="_blank" rel="noopener noreferrer" data-i18n="nav.login">
+                <i class="fas fa-right-to-bracket" aria-hidden="true"></i> <span>Se connecter</span>
+              </a>
+            </li>
+
+          </ul>
+        </nav>
+        <div class="topbar__end">
+        <div class="lang-picker notranslate" id="lang-picker">
+          <button type="button" class="lang-picker__trigger" id="lang-picker-trigger"
+            aria-haspopup="listbox" aria-expanded="false" aria-controls="lang-picker-panel">
+            <span class="lang-picker__globe" aria-hidden="true"><i class="fas fa-globe"></i></span>
+            <span class="lang-picker__value">
+              <span class="lang-picker__name" id="lang-picker-name">Français</span>
+              <span class="lang-picker__iso" id="lang-picker-iso">FR</span>
+            </span>
+            <span class="lang-picker__chevron" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="lang-picker__panel" id="lang-picker-panel" role="listbox" hidden>
+            <p class="lang-picker__heading notranslate">Choisir la langue</p>
+            <ul class="lang-picker__list" id="lang-picker-list"></ul>
+          </div>
+          <div class="gtranslate-engine" id="gt-wrapper-pcsm" hidden aria-hidden="true"></div>
+        </div>
+</div>
+      </div>
+    </div>
+    <div class="topbar-backdrop" id="nav-backdrop" hidden></div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner reveal">
+        <nav class="page-hero__breadcrumb" aria-label="Fil d'Ariane">
+          <a href="index.html">Accueil</a>
+          <span aria-hidden="true">/</span>
+          <span>Contact</span>
+        </nav>
+        <h1>Restons en contact</h1>
+        <p>Une question sur la migration du travail en Côte d'Ivoire ? Écrivez-nous ou contactez-nous via WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag" data-i18n="contact.tag">Contact</span>
+          <h2 data-i18n="contact.h2">Restons en contact</h2>
+          <p data-i18n="contact.intro">Une question ? Écrivez-nous, nous vous répondrons dans les meilleurs délais.</p>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <div class="contact__card">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>E-mail</h4>
+                <a href="mailto:Plateformemigrations.ci@gmail.com">Plateformemigrations.ci@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact__card">
+              <i class="fas fa-location-dot"></i>
+              <div>
+                <h4>Localisation</h4>
+                <p>Abidjan, Côte d'Ivoire</p>
+              </div>
+            </div>
+            <div class="contact__card">
+              <i class="fas fa-globe"></i>
+              <div>
+                <h4>Domaine souhaité</h4>
+                <p>plateformemigrationsci.com</p>
+              </div>
+            </div>
+            <div class="contact__social">
+              <h4>Suivez-nous</h4>
+              <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter / X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+          <form class="contact__form reveal reveal--delay" id="contact-form" novalidate>
+            <input type="text" name="website" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="lang" id="contact-lang" value="fr">
+            <div class="form-group">
+              <label for="name" data-i18n="form.name">Nom et prénom</label>
+              <input type="text" id="name" name="name" required data-i18n-placeholder="form.ph.name" placeholder="Votre nom complet">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email" data-i18n="form.email">E-mail</label>
+                <input type="email" id="email" name="email" required data-i18n-placeholder="form.ph.email" placeholder="votre@email.com">
+              </div>
+              <div class="form-group">
+                <label for="phone" data-i18n="form.phone">Téléphone / WhatsApp</label>
+                <input type="tel" id="phone" name="phone" data-i18n-placeholder="form.ph.phone" placeholder="+225 XX XX XX XX">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject" data-i18n="form.subject">Sujet</label>
+              <select id="subject" name="subject" required>
+                <option value="" data-i18n-option="form.opt.empty">Choisir un sujet</option>
+                <option value="accueil" data-i18n-option="form.opt.accueil">Demande d'accueil</option>
+                <option value="juridique" data-i18n-option="form.opt.juridique">Assistance juridique</option>
+                <option value="formation" data-i18n-option="form.opt.formation">Formation / renforcement</option>
+                <option value="partenariat" data-i18n-option="form.opt.partenariat">Partenariat</option>
+                <option value="autre" data-i18n-option="form.opt.autre">Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message" data-i18n="form.message">Message</label>
+              <textarea id="message" name="message" rows="5" required data-i18n-placeholder="form.ph.message" placeholder="Décrivez votre demande..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="contact-submit">
+              <i class="fas fa-paper-plane"></i> <span data-i18n="contact.send">Envoyer le message</span>
+            </button>
+            <p class="form-feedback" id="form-feedback" role="status"></p>
+          </form>
+        </div>
+      </div>
+      <div class="map map--full reveal">
+        <div class="map__embed">
+          <iframe
+            title="Localisation PCSM-CI — Abidjan"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253682.62294937033!2d-4.1367!3d5.3599!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1ea5311959121%3A0x3fe70ddce19221a6!2sAbidjan%2C%20C%C3%B4te%20d%27Ivoire!5e0!3m2!1sfr!2s!4v1700000000000!5m2!1sfr!2s"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="topbar__brand footer__brand">
+            <img src="images/logo/log.png" alt="Logo PCSM-CI" class="site-logo footer-logo is-loaded" width="48" height="48">
+            <span class="topbar__brand-fallback nav__logo-fallback" aria-hidden="true"><i class="fas fa-hands-holding-circle"></i></span>
+            <span class="topbar__brand-text">PCSM<span>-CI</span></span>
+          </a>
+          <p>Plateforme des Centrales Syndicales sur la Migration — Côte d'Ivoire. Intersyndicale au service des travailleurs depuis 2016.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#apropos">À propos</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#connexion">Se connecter</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Espace PCSM-CI</h4>
+          <ul>
+            <li>
+              <a href="http://62.210.131.72:9091/login.xhtml" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-right-to-bracket"></i> Connexion — Fiche Migration
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:Plateformemigrations.ci@gmail.com">Plateformemigrations.ci@gmail.com</a></li>
+            <li>Abidjan, Côte d'Ivoire</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> PCSM-CI — Tous droits réservés. Réalisé pour <strong>TANO Honorat</strong>.</p>
+        <a href="index.html" class="footer__top" aria-label="Retour en haut"><i class="fas fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/22500000000?text=Bonjour%20PCSM-CI%2C%20je%20souhaite%20obtenir%20des%20informations."
+     class="whatsapp-btn" target="_blank" rel="noopener noreferrer"
+     aria-label="Nous contacter sur WhatsApp" title="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-btn__pulse"></span>
+  </a>
+
+  <script src="js/gtranslate-config.js"></script>
+  <script src="js/gtranslate-loader.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

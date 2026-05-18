@@ -1,0 +1,26 @@
+PCSM-CI — Encodage UTF-8 (obligatoire)
+=====================================
+
+Pour ne plus jamais voir de caracteres bizarres (,,, etc.) :
+
+1. Dans Cursor / VS Code : ne changez PAS l'encodage en "Western" ou "ANSI".
+   Le projet force UTF-8 via .editorconfig et .vscode/settings.json.
+
+2. Apres avoir edite index.html, contact.html ou faq.html avec un autre
+   logiciel (Bloc-notes Windows, Dreamweaver...), lancez :
+
+      fix-encoding.bat
+
+   ou :  python tools/enforce-utf8.py
+
+3. Verification sans modification :
+      python tools/enforce-utf8.py --check
+
+4. Les pages HTML sont enregistrees avec la signature UTF-8 (BOM) pour que
+   Windows les rouvre toujours en UTF-8. Les fichiers PHP n'ont PAS de BOM.
+
+5. Apache (WAMP) envoie charset=UTF-8 via .htaccess.
+
+Ne modifiez pas le HTML francais avec l'outil "Rechercher/Remplacer" de
+Cursor si le fichier est affiche avec des caracteres deja casses : lancez
+d'abord fix-encoding.bat, puis editez.

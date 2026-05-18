@@ -1,0 +1,502 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="PCSM-CI — Plateforme des Centrales Syndicales sur la Migration en Côte d'Ivoire. Accueil, écoute, orientation et défense des droits des travailleurs migrants.">
+  <meta http-equiv="content-language" content="fr">
+  <title>PCSM-CI | Plateforme des Centrales Syndicales sur la Migration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/topbar.css">
+  <link rel="stylesheet" href="css/gtranslate.css">
+  <link rel="stylesheet" href="css/mobile.css">
+  <link rel="icon" href="images/logo/log.png" type="image/png">
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__wrap">
+      <img src="images/logo/log.png" alt="" class="loader__logo" width="80" height="80">
+      <div class="loader__ring" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <header class="site-header" id="header">
+    <div class="utility-bar">
+      <div class="container utility-bar__inner">
+        <a href="mailto:Plateformemigrations.ci@gmail.com" class="utility-bar__item">
+          <i class="fas fa-envelope"></i> Plateformemigrations.ci@gmail.com
+        </a>
+        <span class="utility-bar__item">
+          <i class="fas fa-location-dot"></i> Abidjan, Côte d'Ivoire
+        </span>
+      </div>
+    </div>
+    <div class="topbar">
+      <div class="container topbar__shell">
+        <button type="button" class="topbar__toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+<a href="index.html" class="topbar__brand">
+          <img src="images/logo/log.png" alt="Logo PCSM-CI" class="site-logo is-loaded" id="nav-logo" width="44" height="44">
+          <span class="topbar__brand-fallback nav__logo-fallback" aria-hidden="true"><i class="fas fa-hands-holding-circle"></i></span>
+          <span class="topbar__brand-text">PCSM<span>-CI</span></span>
+        </a>
+        <nav class="topbar__nav" id="nav-menu" aria-label="Navigation principale">
+          <ul class="topbar__list">
+            <li><a href="index.html#accueil" class="topbar__link" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="index.html#apropos" class="topbar__link" data-i18n="nav.about">À propos</a></li>
+            <li><a href="index.html#services" class="topbar__link" data-i18n="nav.services">Services</a></li>
+            <li><a href="index.html#mission" class="topbar__link" data-i18n="nav.mission">Mission</a></li>
+            <li><a href="index.html#galerie" class="topbar__link" data-i18n="nav.gallery">Nos activités</a></li>
+            <li><a href="index.html#temoignages" class="topbar__link" data-i18n="nav.testimonials">Témoignages</a></li>
+            <li><a href="faq.html" class="topbar__link" data-i18n="nav.faq">FAQ</a></li>
+            <li><a href="contact.html" class="topbar__link" data-i18n="nav.contact">Contact</a></li>
+            <li class="topbar__item--mobile-only">
+              <a href="http://62.210.131.72:9091/login.xhtml" class="topbar__link topbar__link--login" target="_blank" rel="noopener noreferrer" data-i18n="nav.login">
+                <i class="fas fa-right-to-bracket" aria-hidden="true"></i> <span>Se connecter</span>
+              </a>
+            </li>
+
+          </ul>
+        </nav>
+        <div class="topbar__end">
+        <div class="lang-picker notranslate" id="lang-picker">
+          <button type="button" class="lang-picker__trigger" id="lang-picker-trigger"
+            aria-haspopup="listbox" aria-expanded="false" aria-controls="lang-picker-panel">
+            <span class="lang-picker__globe" aria-hidden="true"><i class="fas fa-globe"></i></span>
+            <span class="lang-picker__value">
+              <span class="lang-picker__name" id="lang-picker-name">Français</span>
+              <span class="lang-picker__iso" id="lang-picker-iso">FR</span>
+            </span>
+            <span class="lang-picker__chevron" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="lang-picker__panel" id="lang-picker-panel" role="listbox" hidden>
+            <p class="lang-picker__heading notranslate">Choisir la langue</p>
+            <ul class="lang-picker__list" id="lang-picker-list"></ul>
+          </div>
+          <div class="gtranslate-engine" id="gt-wrapper-pcsm" hidden aria-hidden="true"></div>
+        </div>
+        </div>
+      </div>
+    </div>
+    <div class="topbar-backdrop" id="nav-backdrop" hidden></div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero__bg">
+        <img src="images/hero/hero-bg.jpg" alt="" class="hero__bg-image" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async">
+        <div class="hero__bg-overlay" aria-hidden="true"></div>
+        <div class="hero__shape hero__shape--1"></div>
+        <div class="hero__shape hero__shape--2"></div>
+        <div class="hero__shape hero__shape--3"></div>
+      </div>
+      <div class="hero__content container">
+        <div class="hero__text reveal">
+          <span class="hero__badge"><i class="fas fa-flag"></i> <span data-i18n="hero.badge">Abidjan, Côte d'Ivoire — Depuis 2016</span></span>
+          <h1><span data-i18n="hero.title1">Plateforme des Centrales Syndicales sur la </span><span class="gradient-text" data-i18n="hero.title2">Migration</span></h1>
+          <p class="hero__subtitle" data-i18n="hero.subtitle">Intersyndicale dédiée à la migration de main d'œuvre en Côte d'Ivoire. Nous accueillons, écoutons, orientons et défendons les droits de tous les travailleurs, y compris les migrants.</p>
+          <div class="hero__actions">
+            <a href="index.html#services" class="btn btn--primary" data-i18n="hero.btnServices">Découvrir nos services</a>
+            <a href="http://62.210.131.72:9091/login.xhtml" class="btn btn--login" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-right-to-bracket"></i> <span data-i18n="hero.btnLogin">Se connecter</span>
+            </a>
+            <a href="contact.html" class="btn btn--outline" data-i18n="hero.btnContact">Nous contacter</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <strong data-count="2016">0</strong>
+              <span data-i18n="hero.statYear">Année de création</span>
+            </div>
+            <div class="hero__stat">
+              <strong>8+</strong>
+              <span data-i18n="hero.statServices">Services proposés</span>
+            </div>
+            <div class="hero__stat">
+              <strong>100%</strong>
+              <span data-i18n="hero.statEngagement">Engagement syndical</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual reveal reveal--delay">
+          <div class="hero__card">
+            <div class="hero__card-header">
+              <i class="fas fa-users"></i>
+              <span data-i18n="hero.audiences">Nos publics cibles</span>
+            </div>
+            <ul class="hero__card-list">
+              <li><i class="fas fa-check-circle"></i> <span data-i18n="hero.aud1">Travailleurs et travailleuses</span></li>
+              <li><i class="fas fa-check-circle"></i> <span data-i18n="hero.aud2">Travailleurs migrants</span></li>
+              <li><i class="fas fa-check-circle"></i> <span data-i18n="hero.aud3">Migrants de retour</span></li>
+              <li><i class="fas fa-check-circle"></i> <span data-i18n="hero.aud4">Candidats à la migration</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <a href="index.html#apropos" class="hero__scroll" aria-label="Défiler vers le bas"><span></span></a>
+    </section>
+
+    <section class="section section--light" id="apropos">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">À propos</span>
+          <h2>Qui sommes-nous ?</h2>
+          <p>Présenter nos activités et améliorer notre visibilité auprès des travailleurs et partenaires.</p>
+        </div>
+        <div class="about__grid">
+          <div class="about__image reveal">
+            <div class="about__img-wrap">
+              <img src="images/logo/log.png" alt="Logo PCSM-CI" class="about__logo site-logo is-loaded" id="about-logo" width="400" height="400">
+              <div class="about__img-placeholder about__img-fallback" aria-hidden="true" hidden>
+                <i class="fas fa-building-columns"></i>
+                <p>Ajoutez votre logo dans<br><strong>images/logo/</strong></p>
+              </div>
+            </div>
+            <div class="about__experience">
+              <strong>10+</strong>
+              <span>ans d'expérience</span>
+            </div>
+          </div>
+          <div class="about__content reveal reveal--delay">
+            <h3>PCSM-CI — Une intersyndicale au service de la migration</h3>
+            <p>La <strong>Plateforme des Centrales Syndicales sur la Migration en Côte d'Ivoire (PCSM-CI)</strong> est une structure intersyndicale créée en <strong>2016</strong> pour porter la thématique de la migration de main d'œuvre sur le territoire ivoirien.</p>
+            <p>Notre mission est de <strong>présenter nos services</strong>, de <strong>collecter et partager des données</strong> utiles à la protection des travailleurs, et de renforcer la visibilité de l'action syndicale en matière de migration.</p>
+            <ul class="about__features">
+              <li><i class="fas fa-shield-halved"></i> Défense des droits des travailleurs</li>
+              <li><i class="fas fa-scale-balanced"></i> Assistance juridique</li>
+              <li><i class="fas fa-chart-line"></i> Collecte et partage de données</li>
+              <li><i class="fas fa-graduation-cap"></i> Renforcement des capacités</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Services</span>
+          <h2>Ce que nous proposons</h2>
+          <p>Des accompagnements concrets pour tous les acteurs de la migration du travail.</p>
+        </div>
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <div class="service-card__icon"><i class="fas fa-door-open"></i></div>
+            <h3>Accueil</h3>
+            <p>Un premier contact chaleureux et structuré pour orienter chaque demande vers le bon interlocuteur.</p>
+          </article>
+          <article class="service-card reveal reveal--delay">
+            <div class="service-card__icon"><i class="fas fa-ear-listen"></i></div>
+            <h3>Écoute</h3>
+            <p>Des espaces d'écoute confidentiels pour comprendre les besoins des travailleurs et migrants.</p>
+          </article>
+          <article class="service-card reveal reveal--delay-2">
+            <div class="service-card__icon"><i class="fas fa-compass"></i></div>
+            <h3>Orientation</h3>
+            <p>Orientation vers les structures compétentes, partenaires institutionnels et services spécialisés.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__icon"><i class="fas fa-gavel"></i></div>
+            <h3>Assistance juridique</h3>
+            <p>Accompagnement juridique pour faire valoir vos droits en Côte d'Ivoire et à l'international.</p>
+          </article>
+          <article class="service-card reveal reveal--delay">
+            <div class="service-card__icon"><i class="fas fa-hand-fist"></i></div>
+            <h3>Défense des droits</h3>
+            <p>Plaidoyer syndical et défense collective des droits fondamentaux des travailleurs migrants.</p>
+          </article>
+          <article class="service-card reveal reveal--delay-2">
+            <div class="service-card__icon"><i class="fas fa-people-group"></i></div>
+            <h3>Renforcement des capacités</h3>
+            <p>Formations, ateliers et sensibilisations pour autonomiser les travailleurs et leurs organisations.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-card__icon"><i class="fas fa-database"></i></div>
+            <h3>Collecte de données</h3>
+            <p>Production et partage de données fiables sur la migration du travail en Côte d'Ivoire.</p>
+          </article>
+          <article class="service-card reveal reveal--delay">
+            <div class="service-card__icon"><i class="fas fa-share-nodes"></i></div>
+            <h3>Partage d'informations</h3>
+            <p>Diffusion d'informations utiles via nos canaux et ce site vitrine.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gradient" id="mission">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag section__tag--light">Mission & Vision</span>
+          <h2>Notre engagement</h2>
+        </div>
+        <div class="mission__grid">
+          <div class="mission-card reveal">
+            <div class="mission-card__icon"><i class="fas fa-bullseye"></i></div>
+            <h3>Notre mission</h3>
+            <p>Promouvoir une migration de main d'œuvre <strong>humaine, sécurisée et digne</strong>, en défendant les intérêts des travailleurs ivoiriens et migrants à travers l'action syndicale unifiée.</p>
+          </div>
+          <div class="mission-card reveal reveal--delay">
+            <div class="mission-card__icon"><i class="fas fa-eye"></i></div>
+            <h3>Notre vision</h3>
+            <p>Une Côte d'Ivoire où chaque travailleur — qu'il soit local, migrant ou de retour — bénéficie de <strong>droits pleinement respectés</strong> et d'un accompagnement syndical de qualité.</p>
+          </div>
+          <div class="mission-card reveal reveal--delay-2">
+            <div class="mission-card__icon"><i class="fas fa-heart"></i></div>
+            <h3>Nos valeurs</h3>
+            <p><strong>Solidarité</strong>, transparence, inclusion et justice sociale au cœur de toutes nos interventions sur le terrain.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="galerie">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag" data-i18n="gallery.tag">Nos activités</span>
+          <h2 data-i18n="gallery.h2">Nos activités en images</h2>
+          <p data-i18n="gallery.intro">Sur le terrain et au sein des centrales syndicales : moments forts de l'action de la PCSM-CI en Côte d'Ivoire.</p>
+        </div>
+
+        <div class="gallery__filters reveal" role="tablist" aria-label="Filtrer les activités">
+          <button type="button" class="gallery__filter is-active" data-filter="all" aria-selected="true" data-i18n="gallery.filterAll">Toutes</button>
+          <button type="button" class="gallery__filter" data-filter="atelier" aria-selected="false">Ateliers</button>
+          <button type="button" class="gallery__filter" data-filter="formation" aria-selected="false">Formations</button>
+          <button type="button" class="gallery__filter" data-filter="rencontre" aria-selected="false">Rencontres</button>
+          <button type="button" class="gallery__filter" data-filter="plaidoyer" aria-selected="false">Plaidoyer</button>
+          <button type="button" class="gallery__filter" data-filter="assistance" aria-selected="false">Assistance</button>
+          <button type="button" class="gallery__filter" data-filter="migration" aria-selected="false">Migration</button>
+        </div>
+
+        <div class="gallery__mosaic">
+          <article class="gallery__card gallery__card--large reveal" tabindex="0" data-category="atelier">
+            <img src="images/galerie/atelier-syndical.jpg" alt="Atelier syndical — mobilisation des travailleurs" width="900" height="700" loading="lazy" decoding="async">
+            <div class="gallery__card-body">
+              <span class="gallery__card-tag"><i class="fas fa-handshake"></i> Atelier</span>
+              <h3>Atelier syndical</h3>
+              <p>Échanges et coordination entre organisations syndicales membres de la plateforme.</p>
+              <span class="gallery__card-action"><i class="fas fa-expand"></i> Agrandir</span>
+            </div>
+          </article>
+
+          <article class="gallery__card reveal reveal--delay" tabindex="0" data-category="formation">
+            <img src="images/galerie/formation.jpg" alt="Session de formation PCSM-CI" width="600" height="450" loading="lazy" decoding="async">
+            <div class="gallery__card-body">
+              <span class="gallery__card-tag"><i class="fas fa-chalkboard-user"></i> Formation</span>
+              <h3>Renforcement des capacités</h3>
+              <p>Ateliers de sensibilisation sur les droits et la migration du travail.</p>
+              <span class="gallery__card-action"><i class="fas fa-expand"></i> Agrandir</span>
+            </div>
+          </article>
+
+          <article class="gallery__card reveal reveal--delay-2" tabindex="0" data-category="rencontre">
+            <img src="images/galerie/rencontre.jpg" alt="Rencontre avec les travailleurs" width="600" height="450" loading="lazy" decoding="async">
+            <div class="gallery__card-body">
+              <span class="gallery__card-tag"><i class="fas fa-users"></i> Rencontre</span>
+              <h3>Écoute sur le terrain</h3>
+              <p>Accueil et orientation des travailleurs, migrants et candidats à la migration.</p>
+              <span class="gallery__card-action"><i class="fas fa-expand"></i> Agrandir</span>
+            </div>
+          </article>
+
+          <article class="gallery__card reveal" tabindex="0" data-category="plaidoyer">
+            <img src="images/galerie/plaidoyer.jpg" alt="Plaidoyer syndical PCSM-CI" width="600" height="450" loading="lazy" decoding="async">
+            <div class="gallery__card-body">
+              <span class="gallery__card-tag"><i class="fas fa-microphone"></i> Plaidoyer</span>
+              <h3>Voix des travailleurs</h3>
+              <p>Actions de plaidoyer pour la défense des droits fondamentaux.</p>
+              <span class="gallery__card-action"><i class="fas fa-expand"></i> Agrandir</span>
+            </div>
+          </article>
+
+          <article class="gallery__card reveal reveal--delay" tabindex="0" data-category="assistance">
+            <img src="images/galerie/assistance.jpg" alt="Assistance juridique" width="600" height="450" loading="lazy" decoding="async">
+            <div class="gallery__card-body">
+              <span class="gallery__card-tag"><i class="fas fa-scale-balanced"></i> Juridique</span>
+              <h3>Assistance juridique</h3>
+              <p>Accompagnement des travailleurs dans leurs démarches et recours.</p>
+              <span class="gallery__card-action"><i class="fas fa-expand"></i> Agrandir</span>
+            </div>
+          </article>
+
+          <article class="gallery__card reveal reveal--delay-2" tabindex="0" data-category="migration">
+            <img src="images/galerie/migration.jpg" alt="Migration du travail en Côte d'Ivoire" width="600" height="450" loading="lazy" decoding="async">
+            <div class="gallery__card-body">
+              <span class="gallery__card-tag"><i class="fas fa-globe-africa"></i> Migration</span>
+              <h3>Migration du travail</h3>
+              <p>Information et préparation des candidats à une mobilité sécurisée.</p>
+              <span class="gallery__card-action"><i class="fas fa-expand"></i> Agrandir</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="gallery__note reveal">
+          <i class="fas fa-camera" aria-hidden="true"></i>
+          <span data-i18n="gallery.note">Ajoutez vos photos officielles dans le dossier <strong>images/galerie/</strong> (voir LISEZMOI.txt).</span>
+        </p>
+      </div>
+
+      <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Aperçu photo">
+        <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Fermer"><i class="fas fa-times"></i></button>
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Photo précédente"><i class="fas fa-chevron-left"></i></button>
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Photo suivante"><i class="fas fa-chevron-right"></i></button>
+        <span class="lightbox__counter" id="lightbox-counter" aria-live="polite"></span>
+        <div class="lightbox__content" id="lightbox-content"></div>
+      </div>
+    </section>
+
+
+    <section class="section" id="temoignages">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">Témoignages</span>
+          <h2>Ils nous font confiance</h2>
+          <p>Paroles de travailleurs et partenaires accompagnés par la PCSM-CI.</p>
+        </div>
+        <div class="testimonials__slider" id="testimonials-slider">
+          <div class="testimonials__track" id="testimonials-track">
+            <blockquote class="testimonial reveal">
+              <div class="testimonial__stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p>« Grâce à l'orientation de la PCSM-CI, j'ai pu faire valoir mes droits en tant que travailleur migrant. Une équipe à l'écoute et professionnelle. »</p>
+              <footer>
+                <div class="testimonial__avatar">KM</div>
+                <div>
+                  <cite>Kouamé M.</cite>
+                  <span>Travailleur migrant — Abidjan</span>
+                </div>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial reveal">
+              <div class="testimonial__stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p>« En tant que migrant de retour, j'ai trouvé un accompagnement juridique précieux. La plateforme syndicale fait vraiment la différence. »</p>
+              <footer>
+                <div class="testimonial__avatar">AD</div>
+                <div>
+                  <cite>Aminata D.</cite>
+                  <span>Migrante de retour — Bouaké</span>
+                </div>
+              </footer>
+            </blockquote>
+            <blockquote class="testimonial reveal">
+              <div class="testimonial__stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p>« Les formations sur la migration m'ont permis de mieux préparer mon départ. Je recommande vivement la PCSM-CI à tous les candidats. »</p>
+              <footer>
+                <div class="testimonial__avatar">JB</div>
+                <div>
+                  <cite>Jean-Baptiste K.</cite>
+                  <span>Candidat à la migration — Yamoussoukro</span>
+                </div>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="testimonials__nav">
+            <button class="testimonials__btn" id="testimonial-prev" aria-label="Témoignage précédent"><i class="fas fa-chevron-left"></i></button>
+            <div class="testimonials__dots" id="testimonials-dots"></div>
+            <button class="testimonials__btn" id="testimonial-next" aria-label="Témoignage suivant"><i class="fas fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--connect" id="connexion">
+      <div class="container">
+        <div class="connect__box reveal">
+          <div class="connect__content">
+            <span class="section__tag section__tag--light">Espace membre</span>
+            <h2>Se connecter</h2>
+            <p>Accédez à la plateforme <strong>PCSM-CI — Projet Fiche Migration</strong> pour vous connecter à votre espace sécurisé (identifiant et mot de passe).</p>
+          </div>
+          <div class="connect__actions">
+            <a href="http://62.210.131.72:9091/login.xhtml" class="btn btn--primary btn--connect" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-right-to-bracket"></i> Se connecter à la plateforme
+            </a>
+            <p class="connect__hint"><i class="fas fa-lock"></i> Lien vers l'espace de connexion officiel PCSM-CI</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <div class="container reveal">
+        <div class="newsletter__inner">
+          <div class="newsletter__text">
+            <h3><i class="fas fa-envelope-open-text"></i> <span data-i18n="newsletter.title">Newsletter</span></h3>
+            <p data-i18n="newsletter.intro">Recevez nos actualités, formations et alertes sur la migration du travail.</p>
+          </div>
+          <form class="newsletter__form" id="newsletter-form" novalidate>
+            <input type="text" name="website" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="lang" id="newsletter-lang" value="fr">
+            <input type="email" name="email" data-i18n-placeholder="newsletter.ph" placeholder="Votre adresse e-mail" required aria-label="E-mail newsletter">
+            <button type="submit" class="btn btn--primary" id="newsletter-submit" data-i18n="newsletter.btn">S'abonner</button>
+          </form>
+        </div>
+        <p class="newsletter__feedback" id="newsletter-feedback" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html#accueil" class="topbar__brand footer__brand">
+            <img src="images/logo/log.png" alt="Logo PCSM-CI" class="site-logo footer-logo is-loaded" width="48" height="48">
+            <span class="topbar__brand-fallback nav__logo-fallback" aria-hidden="true"><i class="fas fa-hands-holding-circle"></i></span>
+            <span class="topbar__brand-text">PCSM<span>-CI</span></span>
+          </a>
+          <p>Plateforme des Centrales Syndicales sur la Migration — Côte d'Ivoire. Intersyndicale au service des travailleurs depuis 2016.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html#accueil">Accueil</a></li>
+            <li><a href="index.html#apropos">À propos</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#connexion">Se connecter</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Espace PCSM-CI</h4>
+          <ul>
+            <li>
+              <a href="http://62.210.131.72:9091/login.xhtml" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-right-to-bracket"></i> Connexion — Fiche Migration
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:Plateformemigrations.ci@gmail.com">Plateformemigrations.ci@gmail.com</a></li>
+            <li>Abidjan, Côte d'Ivoire</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> PCSM-CI — Tous droits réservés. Réalisé pour <strong>TANO Honorat</strong>.</p>
+        <a href="index.html#accueil" class="footer__top" aria-label="Retour en haut"><i class="fas fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/22500000000?text=Bonjour%20PCSM-CI%2C%20je%20souhaite%20obtenir%20des%20informations."
+     class="whatsapp-btn" target="_blank" rel="noopener noreferrer"
+     aria-label="Nous contacter sur WhatsApp" title="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-btn__pulse"></span>
+  </a>
+
+  <script src="js/gtranslate-config.js"></script>
+  <script src="js/gtranslate-loader.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

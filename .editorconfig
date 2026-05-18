@@ -1,0 +1,10 @@
+# Encodage UTF-8 obligatoire pour éviter les caractères français cassés (é, è, à, œ, etc.)
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[*.{html,php,js,css,json}]
+charset = utf-8
