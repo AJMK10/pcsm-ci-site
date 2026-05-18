@@ -32,12 +32,12 @@ git init
 git add .
 git commit -m "Site vitrine PCSM-CI"
 git branch -M main
-git remote add origin https://github.com/VOTRE_COMPTE/pcsm-ci-site.git
+git remote add origin https://github.com/AJMK10/pcsm-ci-site.git
 git push -u origin main
 ```
 
 3. Sur GitHub : **Settings → Pages → Source** : branche `main`, dossier `/ (root)`
-4. Le site sera disponible à : `https://VOTRE_COMPTE.github.io/pcsm-ci-site/`
+4. Le site sera disponible à : `https://ajmk10.github.io/pcsm-ci-site/`
 
 ## Encodage UTF-8
 
